@@ -7,39 +7,66 @@
   <title>Via Mercato · Les Berges du Lac 2</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=Cormorant+Garamond&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&amp;family=DM+Serif+Text&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="interactions.js" defer></script>
 </head>
-<body class="wide">
+<body class="market">
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="wrap">
     <a class="wordmark" href="#contenu">Via Mercato</a>
-    <nav aria-label="Navigation principale"><a href="#cuisine">La cuisine</a><a href="#visite">Nous trouver</a></nav>
+    <nav aria-label="Navigation principale"><a href="#cuisine">Cuisine</a><a href="#menu">Menu</a><a href="#avis">Avis</a><a href="#contact">Réserver</a><a href="#visite">Adresse</a></nav>
   </header>
+  <div class="page-progress" aria-hidden="true"></div>
   <main id="contenu">
     <section class="hero wrap">
       <div class="hero-copy">
         <p class="kicker">Les Berges du Lac 2 · Grand Tunis</p>
         <h1>Via Mercato</h1>
         <p class="tagline">À table, au Lac 2</p>
-        <a class="button" href="#cuisine">Découvrir la cuisine</a>
+        <a class="button" href="#menu">Voir le menu</a>
       </div>
       <figure class="hero-photo">
-        <img src="assets/cuisine.jpg" alt="" width="768" height="512" fetchpriority="high">
+        <img src="assets/editorial.jpg" alt="" width="397" height="396" fetchpriority="high">
         <figcaption>Photo d’illustration</figcaption>
       </figure>
     </section>
     <section class="cuisine" id="cuisine">
       <div class="wrap">
         <p class="kicker">La cuisine</p>
-        <h2>À la carte.</h2>
+        <h2>Le marché à table.</h2>
         <p class="intro">Pizza, pâtes fraîches et fruits de mer au bord du quartier du Lac.</p>
-        <ul class="cards">
-        <li><h3>Pâtes fraîches</h3><p>Les pâtes aux fruits de mer côtoient les fettuccine au saumon.</p></li>
-        <li><h3>Les pizzas</h3><p>La pizza au saumon fait partie des spécialités citées.</p></li>
-        <li><h3>Desserts italiens</h3><p>Le tiramisu accompagne la fin du repas.</p></li>
+        <ul class="cards" aria-label="Catégories de la carte">
+          <li><a class="dish-link" href="#carte-1"><div class="dish-image"><img src="assets/specialite-1.jpg" alt="" width="480" height="312" loading="lazy"></div><h3>Pâtes fraîches</h3></a></li>
+          <li><a class="dish-link" href="#carte-2"><div class="dish-image"><img src="assets/specialite-2.jpg" alt="" width="480" height="312" loading="lazy"></div><h3>Les pizzas</h3></a></li>
+          <li><a class="dish-link" href="#carte-3"><div class="dish-image"><img src="assets/specialite-3.jpg" alt="" width="480" height="312" loading="lazy"></div><h3>Desserts italiens</h3></a></li>
         </ul>
-        <a class="button outline" href="https://m.facebook.com/via.mercato.officiel/">Via Mercato sur Facebook</a>
+      </div>
+    </section>
+    <section class="menu" id="menu">
+      <div class="wrap menu-layout">
+        <div><p class="kicker">Menu</p><h2>La carte.</h2><p class="intro">Découvrez la sélection, puis consultez les informations du restaurant pour la carte complète.</p><a class="button outline" href="https://www.kharjet.tn/food-drink/via-mercato-lac-2/#menu">Consulter le menu</a></div>
+        <div class="menu-list">
+          <details id="carte-1"><summary>Pâtes fraîches</summary><p>Les pâtes aux fruits de mer côtoient les fettuccine au saumon.</p></details>
+          <details id="carte-2"><summary>Les pizzas</summary><p>La pizza au saumon fait partie des spécialités citées.</p></details>
+          <details id="carte-3"><summary>Desserts italiens</summary><p>Le tiramisu accompagne la fin du repas.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="reviews" id="avis">
+      <div class="wrap review-layout">
+        <div><p class="kicker">Google Maps</p><h2>Avis des clients.</h2></div>
+        <div class="review-panel">
+          <span class="reviews-emblem" aria-hidden="true">☆</span>
+          <p>Retrouvez les notes et les avis des visiteurs sur la fiche Google Maps du restaurant.</p>
+          <a class="button outline" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Mercato+Les+Berges+du+Lac+2+Tunis">Lire les avis sur Google Maps</a>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-layout">
+        <h2>Réserver.</h2>
+        <div><p>Demandez une table et confirmez la date et le nombre de convives auprès du restaurant.</p><a class="button" href="tel:+21625999444">Réserver par téléphone</a></div>
       </div>
     </section>
     <section class="visit wrap" id="visite">
